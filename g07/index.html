@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal Register Monitor — U.S. federal rules as structured data | QYM Studio</title>
+<meta name="description" content="Monitor the official Federal Register API for new rules, proposed rules, notices, and presidential documents. Metadata only. US$4 per 1,000 results.">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Federal Register Monitor", "description": "Monitor the official Federal Register API for new rules, proposed rules, notices, and presidential documents. Metadata only; no document bodies or PDFs.", "brand": {"@type": "Brand", "name": "QYM Studio"}, "offers": {"@type": "Offer", "price": "4", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://apify.com/qym-studio/federal-register-monitor?utm_source=qymstudio-site&utm_medium=website"}}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">QYM Studio</a>
+    <nav class="nav">
+      <a href="../index.html#products">Products</a>
+      <a href="https://qymstudio.gumroad.com/?utm_source=qymstudio-site&utm_medium=website">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article class="product">
+<div class="wrap narrow">
+<p class="back"><a href="../index.html">← All products</a></p>
+<p class="eyebrow">Apify Actor · pay per result</p>
+<h1>Federal Register Monitor</h1>
+<p class="lead">Track new U.S. federal rules, proposed rules, notices, and presidential documents as structured data. Metadata only — no document bodies or PDFs.</p>
+<p class="price-line"><span class="price">US$4 per 1,000 results</span> <span class="price-note">no monthly fee</span></p>
+<p><a class="btn" href="https://apify.com/qym-studio/federal-register-monitor?utm_source=qymstudio-site&utm_medium=website">View on Apify →</a></p>
+<p class="fine">Pay-per-result: US$4 per 1,000 results (US$0.004 per result), plus Apify's default US$0.00005 Actor-start charge per run. A free sample dataset is on the Actor page.</p>
+
+<h2>What it returns</h2>
+<p>One row per document, with nine metadata fields:</p>
+<ul>
+<li><code>documentNumber</code>, <code>title</code>, <code>type</code></li>
+<li><code>agencies</code>, <code>publicationDate</code>, <code>abstract</code> (up to 2,000 characters)</li>
+<li><code>htmlUrl</code>, <code>pdfUrl</code> (links only), <code>firstSeenAt</code></li>
+</ul>
+<p>No document body, raw text, PDF content, docket details, or personal data is output. HTML and PDF fields are links only.</p>
+
+<h2>Filters and options</h2>
+<ul>
+<li><code>keywords</code> — up to 20 keywords, sent to the Federal Register API's full-text search</li>
+<li><code>agencySlugs</code> — up to 50 official agency slugs</li>
+<li><code>documentTypes</code> — <code>RULE</code>, <code>PRORULE</code>, <code>NOTICE</code>, <code>PRESDOCU</code></li>
+<li><code>lookbackDays</code> — 1 to 365 (default 7)</li>
+<li><code>maxResults</code> — 1 to 1,000 (default 100); up to 10 API pages per run</li>
+<li><code>onlyNew</code> — return only document numbers not recorded as seen by earlier runs</li>
+</ul>
+
+<h2>Pricing</h2>
+<ul>
+<li>US$4 per 1,000 results — US$0.004 per delivered result.</li>
+<li>Apify's default Actor-start charge is US$0.00005 per run.</li>
+<li>No monthly fee. Result charges apply only to dataset rows written as results; filtered-out, empty, and failed runs produce no result charge, but the Actor-start charge may still apply.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+<li><strong>Source:</strong> the official public Federal Register API. It needs no API key or account.</li>
+<li>Federal Register material may be reproduced or republished under 1 CFR 2.6.</li>
+<li>This is an independent Actor and is not affiliated with, endorsed by, or sponsored by the Office of the Federal Register, NARA, or GPO.</li>
+<li>No built-in alerts: schedule the Actor and connect the dataset to your own workflow.</li>
+<li>No full text, PDF contents, docket details, comments, or legal analysis.</li>
+<li>State for <code>onlyNew</code> is stored in the named key-value store <code>federal-register-monitor-state</code> under <code>seen-documents</code>.</li>
+</ul>
+
+<h2>FAQ</h2>
+<div class="faq">
+<details><summary>Does it download PDFs or full documents?</summary><p>No. It requests only metadata fields and never fetches document bodies or PDF files.</p></details>
+<details><summary>Does it need a Federal Register API key?</summary><p>No. It uses the official public Federal Register API, which requires no key or account.</p></details>
+<details><summary>Can I avoid paying for documents I have already seen?</summary><p>Yes. Turn on onlyNew. The first run returns all matches and records the document numbers; later runs skip the ones already seen. To reset, delete the seen-documents record in Apify Console → Storage → Key-value stores.</p></details>
+<details><summary>Is this the official Federal Register?</summary><p>No. It is an independent Actor that reads the public Federal Register API. The official legal edition is published by GPO at govinfo.gov.</p></details>
+</div>
+
+<div class="cta-box">
+<p><strong>Federal Register Monitor</strong> — US$4 per 1,000 results</p>
+<p><a class="btn" href="https://apify.com/qym-studio/federal-register-monitor?utm_source=qymstudio-site&utm_medium=website">View on Apify →</a></p>
+</div>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 QYM Studio. Practical templates and data tools for small businesses.</p>
+    <p><a href="../index.html">All products</a> · <a href="https://qymstudio.gumroad.com/?utm_source=qymstudio-site&utm_medium=website">Gumroad store</a></p>
+  </div>
+</footer>
+</body>
+</html>
