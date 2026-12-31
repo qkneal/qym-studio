@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Investment Agent Reality Check: 10 Questions Before You Trust It | QYM Studio</title>
+<meta name="description" content="Ten practical questions to verify AI trading and stock-picking agents: real orders, look-ahead bias, costs, loss limits, AI-washing rules, and auditable records.">
+<link rel="canonical" href="https://qkneal.github.io/qym-studio/ai-investment-agent-checklist/">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Investment Agent Reality Check: 10 Questions Before You Trust It", "description": "Ten practical questions to verify AI trading and stock-picking agents before trusting performance claims.", "datePublished": "2026-12-31", "author": {"@type": "Organization", "name": "QYM Studio", "url": "https://qkneal.github.io/qym-studio/"}, "mainEntityOfPage": "https://qkneal.github.io/qym-studio/ai-investment-agent-checklist/"}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">QYM Studio</a>
+    <nav class="nav">
+      <a href="../index.html#products">Products</a>
+      <a href="https://qymstudio.gumroad.com/?utm_source=qymstudio-site&amp;utm_medium=website">Gumroad store</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article class="product">
+<div class="wrap narrow">
+<p class="back"><a href="../index.html">← Back to QYM Studio</a></p>
+<p class="eyebrow">Buyer’s guide · QYM Studio · December 31, 2026</p>
+<h1>AI Investment Agent Reality Check: 10 Questions Before You Trust It</h1>
+<p class="lead">Before you believe “my AI made 30% this month,” ask ten concrete questions about orders, data, costs, guardrails, licenses, and receipts.</p>
+
+<p>You have probably seen the post: “I used AI to trade stocks and made 30% in a month.” Underneath is a screenshot of an equity curve, and a comment section full of people asking to be let in.</p>
+
+<p>Pause before you believe it — and before you share it. The label “AI” tells you nothing about whether the system makes money.</p>
+
+<p>By an <strong>AI investment agent</strong> we mean a program that reads news, interprets charts or filings, writes analysis, and in some setups places buy or sell orders with little or no human input. It can look like an analyst who never sleeps. But is it analyzing or guessing? Is it making money in the market, or making money from you?</p>
+
+<p>You do not need to be a programmer or understand every financial term to tell the difference. You only need to know what to ask. The ten questions below are designed to separate a working system from a good story.</p>
+
+<p>The public evidence so far argues for skepticism. In the first season of <strong>Nof1’s Alpha Arena</strong>, six frontier models were each given $10,000 to trade real cryptocurrencies. When the contest ended on November 3, 2025, four of the six lost money; winner Qwen3 MAX finished at $12,231. In 2026, eight models each received $10,000 across four separate two-week US tech-stock challenges — 32 results in total. Only six finished positive, and the combined portfolio dropped by roughly one third, according to Briefs Finance.</p>
+
+<p>None of this means AI is useless. The same research shows it can be a capable research assistant and tool user. It means <em>predicting well</em> and <em>making money after costs</em> are separated by a long distance.</p>
+
+<p><strong>How to use this checklist:</strong> do not argue with strangers online. Pick the three or four questions you care about most and ask the seller, developer, or influencer to answer them directly. If they dodge the question or change the subject, that is your answer.</p>
+
+<h2>1. Does it actually place trades, or only produce research?</h2>
+<p>Many popular “AI hedge fund” projects never touch an order book. <code>ai-hedge-fund</code> on GitHub — about 65,352 stars when checked on December 31, 2026 — states in its README that it is for educational purposes only and that the system does not actually make any trades. Stars measure attention, not returns. Even benchmarks built for realistic markets, such as <strong>StockBench</strong>, find that most leading LLMs struggle to beat a simple buy-and-hold baseline over multi-month runs.</p>
+<p>If a performance claim does not clearly state whether real orders were placed, the rest of the numbers do not matter yet.</p>
+
+<h2>2. Is the track record real money or paper trading?</h2>
+<p>Paper trading costs nothing when it goes wrong. Real capital creates slippage, execution delays, emotional pressure on the operator, and real losses. In Alpha Arena’s first season four of six models lost real money; in the 2026 tech-stock challenges only six of 32 results were positive.</p>
+<p>Real-money results are more meaningful than paper fills — but only if they pass the next set of questions.</p>
+
+<h2>3. Does the backtest peek into the future?</h2>
+<p>Testing a strategy on historical data is called a backtest. The trap is that a language model may have seen the outcome during training — a form of <strong>look-ahead bias</strong>.</p>
+<p>A November 2026 study (<a href="https://arxiv.org/abs/2611.22177">arXiv:2611.22177</a>) tested LLM trading agents on 598 earnings announcements (plus 409 bad-news drops). Given only the ticker and the dates, a GPT-based model called the direction of earnings 59.2% of the time before its training cutoff, versus 53.3% after it — a 5.9 percentage-point drop once memorized history ran out. Across five models from four vendors, none beat simple benchmark bets. The authors’ rule of thumb is worth borrowing: test event strategies blind, after the training cutoff.</p>
+<p>Backtests also flatter strategies when they include only companies that survived or only the best-performing years.</p>
+
+<h2>4. How long is the sample, how many assets — and where did the losers go?</h2>
+<p>Two weeks, a handful of tickers, and a few dozen trades prove very little. In the 2026 Alpha Arena results, only 6 of 32 runs were positive. Briefs also cites an AI-focused blog, Flat Circle, that reviewed 11 public trading arenas: every arena had at least one winning model, yet only two of the 11 had a profitable <em>median</em> model.</p>
+<p>Always ask: how many total attempts were run, and are you being shown only the one that won?</p>
+
+<h2>5. Are fees, spreads, slippage, and leverage costs included?</h2>
+<p>Backtests love to omit transaction costs. Real markets charge commissions and bid–ask spreads, and market orders move prices (slippage). Leverage magnifies losses faster than gains.</p>
+<p>Overtrading is a documented failure mode in these experiments. In one 2026 Alpha Arena challenge, Briefs reported that Qwen executed 1,418 trades under a single prompt while Grok 4.20 made 158. Ask directly: <em>is this return net of all fees and slippage, and at what assumed cost rate?</em> Many “guaranteed” strategies turn negative once costs are counted.</p>
+
+<h2>6. Are stop-loss and position limits enforced outside the model?</h2>
+<p>A model can misread a headline, chase momentum, or pile into one position. If the only brake is the model’s own judgment, one bad call can be catastrophic.</p>
+<p>Two 2026 security studies quantified this. FARSIGHT (<a href="https://arxiv.org/abs/2609.19705">arXiv:2609.19705</a>) reviewed 15 academic trading schemes and found that none of the seven code releases enforced a stop-loss or position limit outside the LLM, nor a halt that skipped LLM inference. A broader measurement of 26 options-trading systems (<a href="https://arxiv.org/abs/2610.24289">arXiv:2610.24289</a>) found that 13 could reach unbounded loss — including six of the eight broker-native interfaces studied.</p>
+<p>Ask where the hard limits live: in code outside the model, or only in a prompt?</p>
+
+<h2>7. Does a human have to confirm critical steps?</h2>
+<p>In that same 26-system study, 17 systems could execute with no mandatory human confirmation step — and none of the 26 authenticated their text sources or cross-checked market data. “Fully autonomous” means the software can sell while you sleep, including in response to manipulated input.</p>
+<p>If someone pitches “set it and forget it,” the real question is: who absorbs the worst-case loss?</p>
+
+<h2>8. Does it make money from trading — or by selling to you?</h2>
+<p>Along the AI-investing value chain, the clearest public revenue belongs to data and tool vendors, not necessarily to traders. Their pricing is public and easy to check (checked December 31, 2026):</p>
+<ul>
+<li><strong>Financial Datasets</strong> (market-data API for agents): $20 one-time for 1,000 requests (personal license), $1,000/month (or $10,000/year billed yearly) for commercial Scale, and custom Enterprise pricing.</li>
+<li><strong>Composer</strong> (automated trading platform): Starter $0, Advanced $10/month, and Pro at $32/month billed yearly ($384/year).</li>
+</ul>
+<p>There is nothing wrong with selling tools. Just do not confuse a vendor’s revenue with proof that its users beat the market. Selling shovels is a business; whether a particular shovel strikes gold is a separate claim.</p>
+
+<h2>9. Is it licensed — and is its “AI” claim real?</h2>
+<p>Regulators have already acted on exaggerated AI claims. On March 18, 2024, the U.S. Securities and Exchange Commission (SEC) announced settled charges against two investment advisers, Delphia (USA) Inc. and Global Predictions Inc., for false and misleading statements about their use of AI. They agreed to pay <strong>$400,000 in total civil penalties</strong> ($225,000 and $175,000). Legal analyses of that action (such as WilmerHale’s April 2, 2024 briefing via Legal 500) also note the SEC’s earlier February 2024 settlement with Rockwell Capital Management and its January 2024 investor alert warning about AI-related investment fraud and “guaranteed” returns.</p>
+<p>Rules differ by jurisdiction. In China, CSRC rules require securities investment advisory qualification for commercial “stock-picking software” advice (provisional rules issued December 7, 2012, effective January 1, 2013), and programmatic securities trading has been subject to reporting rules since October 8, 2024 (rules published May 15, 2024).</p>
+<p>Giving unlicensed public stock recommendations is a compliance red flag on its own, regardless of whether AI is involved.</p>
+
+<h2>10. Can the returns be independently reconciled?</h2>
+<p>This is the hardest and final question. Can the promoter provide raw account statements, execution logs, and fee breakdowns that reconcile with each other?</p>
+<p>If the evidence is a screenshot, a phrase like “X% a month,” or an invitation to join a private group chat, you have no evidence. Walk away immediately from anyone promising “guaranteed profits,” “capital protection,” or “high returns with no risk.” Without statements, do not listen to the story.</p>
+
+<div class="cta-box">
+<p><strong>Three rules to remember:</strong></p>
+<ul>
+<li>No statements, only screenshots → don’t believe it.</li>
+<li>Returns without drawdown → don’t believe it.</li>
+<li>“AI” with no license → don’t believe it.</li>
+</ul>
+<p>This checklist does not recommend stocks, predict prices, or promise returns. It helps you avoid being the easy mark. Next time someone sends you an AI trading chart, send these ten questions back. Read on only if they answer them line by line.</p>
+</div>
+
+<h2>Want the printable, tick-box version?</h2>
+<p>QYM Studio turned this due-diligence framework into a fuller buyer’s workbook: <strong>AI Investment Agent Reality Check — 18-Check Scorecard &amp; 40 Questions</strong>. It adds scoring columns so you can compare two or three “AI trading” products side by side before spending money on them.</p>
+<p><a class="btn" href="https://qymstudio.gumroad.com/l/qykkyo?utm_source=qymstudio-site&amp;utm_medium=article&amp;utm_campaign=b3">View the $9 scorecard on Gumroad →</a></p>
+
+<h2>Sources and verification notes</h2>
+<p class="small">All links below were accessed and checked on December 31, 2026. Figures reflect the source text on that date; live contest pages, repository star counts, and software pricing can change.</p>
+<ol class="small">
+<li><strong>Live contest results:</strong> ForkLog, “Four Out of Six AI Models Suffer Losses in Trading Tournament” (published Nov 4, 2025) — <a href="https://forklog.com/en/four-out-of-six-ai-models-suffer-losses-in-trading-tournament/">forklog.com</a> (Qwen3 MAX $12,231; four of six below $10,000). Briefs Finance, “Public AI Trading Contests Largely Lose Money and Raise New Questions” (published Nov 7, 2026) — <a href="https://www.briefs.co/news/public-ai-trading-contests-largely-lose-money-and-raise-new/">briefs.co</a> (8 models × 4 challenges, 6 of 32 positive, combined portfolio down ~1/3; Flat Circle review of 11 arenas, 2 with profitable median; trade counts).</li>
+<li><strong>Open-source repositories &amp; benchmarks:</strong> <code>virattt/ai-hedge-fund</code> README and GitHub API (65,352 stars, accessed Dec 31, 2026) — <a href="https://github.com/virattt/ai-hedge-fund">github.com/virattt/ai-hedge-fund</a> (“for educational purposes only”; “the system does not actually make any trades”). StockBench, arXiv:2510.02209 — <a href="https://arxiv.org/abs/2510.02209">arxiv.org/abs/2510.02209</a> (contamination-free multi-month benchmark; most models fail to beat buy-and-hold).</li>
+<li><strong>Academic studies:</strong> “The Only Edge Was Memorized in Training” (submitted Nov 17, 2026), <a href="https://arxiv.org/abs/2611.22177">arXiv:2611.22177</a>. “Trading Agents or Market Crashers?” (submitted Sep 17, 2026; v3 Oct 25, 2026), <a href="https://arxiv.org/abs/2609.19705">arXiv:2609.19705</a>. “Unbounded Losses, Unchecked Inputs: Measuring the Safeguards of LLM Options-Trading Agents” (submitted Oct 16, 2026), <a href="https://arxiv.org/abs/2610.24289">arXiv:2610.24289</a>.</li>
+<li><strong>Regulatory sources:</strong> SEC press release 2024-36 (March 18, 2024), <a href="https://www.sec.gov/newsroom/press-releases/2024-36">sec.gov</a>. WilmerHale via Legal 500, “SEC Brings Two More ‘AI Washing’ Enforcement Actions…” (published April 2, 2024; covers Delphia, Global Predictions, Rockwell Capital, and the Jan 2024 SEC investor alert), <a href="https://www.legal500.com/intelligence/united-states/corporate-commercial-law/sec-brings-two-more-ai-washing-enforcement-actions-against-investment-advisers-continuing-its-pursuit-of-misstatements-related-to-ai">legal500.com</a>. CSRC programmatic trading rules (published May 15, 2024; effective Oct 8, 2024), <a href="https://www.csrc.gov.cn/csrc/c100028/c7480577/content.shtml">csrc.gov.cn</a>. CSRC stock-picking software rules (published Dec 7, 2012; effective Jan 1, 2013), <a href="https://www.csrc.gov.cn/csrc/c100028/c1002385/content.shtml">csrc.gov.cn</a>.</li>
+<li><strong>Tool pricing pages:</strong> Financial Datasets pricing — <a href="https://www.financialdatasets.ai/pricing">financialdatasets.ai/pricing</a>. Composer pricing — <a href="https://www.composer.trade/pricing">composer.trade/pricing</a> (both accessed Dec 31, 2026).</li>
+</ol>
+
+<p class="fine"><strong>Disclosure &amp; disclaimer:</strong> Written for QYM Studio with AI-assisted research and source verification. QYM Studio publishes templates and data tools and sells the optional checklist linked above. This article is for general educational information only and does not constitute investment, legal, or tax advice or a recommendation of any security or trading system.</p>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 QYM Studio. Practical templates and data tools for small businesses.</p>
+    <p><a href="../index.html">All products</a> · <a href="https://qymstudio.gumroad.com/?utm_source=qymstudio-site&amp;utm_medium=website">Gumroad store</a></p>
+  </div>
+</footer>
+</body>
+</html>
